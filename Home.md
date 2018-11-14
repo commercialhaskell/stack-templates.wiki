@@ -8,9 +8,13 @@ https://github.com/commercialhaskell/stack-templates
 
 ## Using the templates
 
-The commands below require the (not yet release) Stack 1.8. If the template identifier is `template-id`, you can create a project called `myproj` with:
+The commands below require stack 1.9. If the template identifier is `template-id`, you can create a project called `myproj` with:
 
     $ stack new myproj template-id
+
+`template-id` may be a file, url or remote repository. For the latter case, an example may be `yesodweb/simple`, which will correspond to <https://github.com/yesodweb/stack-templates/blob/master/simple.hsfiles>.
+
+Note: There is currently a bug on Windows which means github templates must be preceded by `github:` e.g. `github:yesodweb/simple`.
 
 ## Command line applications
 
