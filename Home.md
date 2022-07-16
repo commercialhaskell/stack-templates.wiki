@@ -16,6 +16,29 @@ The commands below require stack 1.9. If the template identifier is `template-id
 
 Note: There is currently a bug on Windows which means github templates must be preceded by `github:` e.g. `github:yesodweb/simple`.
 
+## Simple templates
+
+* `new-template`: used by Stack by default, if no alternative template is
+  specified. Provides a `package.yaml` file, which will be used by Stack's
+  in-built version of [Hpack](https://github.com/sol/hpack) to generate a
+  corresponding `.cabal` file. Covers an executable (in `app/Main.hs`), a
+  library and dependency (in `src/Lib.hs`), and a (not implemented) test
+  executable (in `test/Spec.hs`).
+
+* `kurt`: named after Will Kurt, the author of the 2018 book _Get Programming
+  with Haskell_. Equivalent to `new-template` other than it does not provide a
+  `package.yaml` file but provides a `.cabal` file directly.
+
+* `simple`: Provides only a 'hello world' executable in `src/Main.hs`. Does not 
+  provide a `package.yaml` file but provides a `.cabal` file directly.
+
+* `simple-hpack`: Equivalent to `simple` other than it provides a `package.yaml`
+  file, which will be used by Stack's in-build version of
+  [Hpack](https://github.com/sol/hpack) to generate a corresponding `.cabal` file.
+
+* `simple-library`: Equivalent to `kurt` other than it does not provide a test
+  executable.
+
 ## Command line applications
 
 * `rio`: provides a library, executable, and test suite based on the `rio` library. Provides built in logging and command line parsing support.
