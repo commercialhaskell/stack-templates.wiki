@@ -1,20 +1,29 @@
-Welcome to the stack-templates wiki! This Wiki is intended to provide access to information on common templates you may wish to use. We're in the process of converting over to this Wiki from the original `stack templates` approach used in Stack 1.7 and earlier. You can still find information on the original templates at:
+Welcome to the `stack-templates` wiki! This wiki is intended to provide access to
+information about common Stack project templates you may wish to use.
+
+A different approach was taken to Stack project templates before version 1.9.1
+of Stack. You can find information on the original templates at:
 
 https://github.com/commercialhaskell/stack-templates/blob/master/template-info.yaml
 
-Or check out the raw list of templates available from commercialhaskell at:
+The templates available from `commercialhaskell` are the `.hsfiles` files listed
+at:
 
 https://github.com/commercialhaskell/stack-templates
 
 ## Using the templates
 
-The commands below require stack 1.9. If the template identifier is `template-id`, you can create a project called `myproj` with:
+The commands below require version 1.9.1 of Stack or later.
 
-    $ stack new myproj template-id
+If the template identifier is `template-id`, you can create a project called
+`myproject` with command:
 
-`template-id` may be a file, url or remote repository. For the latter case, an example may be `yesodweb/simple`, which will correspond to <https://github.com/yesodweb/stack-templates/blob/master/simple.hsfiles>.
+    stack new myproject template-id
 
-Note: There is currently a bug on Windows which means github templates must be preceded by `github:` e.g. `github:yesodweb/simple`.
+`template-id` may be a file, URL or remote repository. An example of a
+`template-id` that is a remote repository is `yesodweb/simple`. That will
+correspond to the URL
+<https://github.com/yesodweb/stack-templates/blob/master/simple.hsfiles>.
 
 ## Simple templates
 
@@ -41,13 +50,15 @@ Note: There is currently a bug on Windows which means github templates must be p
 
 ## Command line applications
 
-* `rio`: provides a library, executable, and test suite based on the `rio` library. Provides built in logging and command line parsing support.
+* `rio`: provides a library, executable, and test suite based on the `rio` library.
+  Provides built in logging and command line parsing support.
 
-## Web apps
+## Web applications
 
 ### Yesod
 
-Yesod provides many different flavors of its scaffold depending on which database—if any—you wish to use.
+Yesod provides many different flavors of its scaffold depending on which database (if
+any) you wish to use.
 
 * `yesodweb/postgres`
 * `yesodweb/mysql`
